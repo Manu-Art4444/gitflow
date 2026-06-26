@@ -1,3 +1,5 @@
 <?php
-echo "modulo de usuarios"
+echo "modulo de usuarios";
+echo "editar usuarios";
+
 ?>
